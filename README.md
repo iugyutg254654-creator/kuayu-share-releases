@@ -6,12 +6,12 @@
 
 ## 下载安装
 
-下表是 [v1.0.29 发布页](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/tag/v1.0.29) 的固定版本下载链接。之后的新版本请从上方「下载最新版」进入。
+下方链接随最新正式版更新。若直链暂时无法下载，请打开[最新发布页](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/latest)，在 Assets 中选择带版本号的 EXE 或 APK。
 
 | 平台 | 安装包 | 使用说明 |
 | --- | --- | --- |
-| Windows 电脑版 | [跨语 1.0.29 · EXE](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/download/v1.0.29/Kuayu-Windows-1.0.29.exe) | 支持电脑声音和麦克风。离线升级请一并下载 [windows.json](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/download/v1.0.29/windows.json)。 |
-| Android 安卓版 | [跨语 1.0.21 · APK](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/download/v1.0.29/Kuayu-Android-1.0.21.apk) | 支持麦克风收音。其他应用的声音能否录入，取决于系统和应用权限。 |
+| Windows 电脑版 | [下载 Windows 版 · EXE](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/latest/download/Kuayu-Windows.exe) | 支持电脑声音和麦克风。离线升级请将安装包和 [windows.json](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/latest/download/windows.json) 放在同一目录。 |
+| Android 安卓版 | [下载安卓版 · APK](https://github.com/iugyutg254654-creator/kuayu-share-releases/releases/latest/download/Kuayu-Android.apk) | 支持麦克风收音。其他应用的声音能否录入，取决于系统和应用权限。 |
 | iOS | 尚未提供 | — |
 
 这是自填 API 版。如需使用云端服务，请先在设置的「API 入口」填写自己的 API 密钥。
